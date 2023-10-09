@@ -10,7 +10,7 @@ In this section, we highlight the papers, blogs, and open-source code from IBM's
 
 * **PatchTST:** Nie, Y., Nguyen, N. H., Sinthong, P., & Kalagnanam, J. (2022). A Time Series is Worth 64 Words: Long-term Forecasting with Transformers, ICLR 2023, arXiv preprint arXiv:2211.14730 **(citations: 46)**
 
-* **TSMixer:** Vijay Ekambaram, Arindam Jati, Nam Nguyen, Phanwadee Sinthong, Jayant Kalgnanam. TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting, 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '23), Research Track, August 6-10, 2023, Long Beach, CA, USA https://arxiv.org/abs/2306.09364 (New ones, citations: 3)
+* **PatchTSMixer:** Vijay Ekambaram, Arindam Jati, Nam Nguyen, Phanwadee Sinthong, Jayant Kalgnanam. TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting, 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '23), Research Track, August 6-10, 2023, Long Beach, CA, USA https://arxiv.org/abs/2306.09364 (New ones, citations: 3)
 
 * **NPF:** Ekambaram, V., Manglik, K., Mukherjee, S., Sajja, S. S. K., Dwivedi, S., & Raykar, V. (2020, August). Attention based multi-modal new product sales time-series forecasting. In Proceedings of the 26th ACM SIGKDD international conference on knowledge discovery & data mining (pp. 3110-3118). **(citations: 45)**
 
