@@ -1,4 +1,4 @@
-Time-Series Foundation Models (TSFM)
+# Time-Series Foundation Models (TSFM)
 
 In this section, we highlight the papers, blogs, and open-source code from IBM's TSFM group.
 
