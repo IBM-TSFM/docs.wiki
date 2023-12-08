@@ -2,6 +2,13 @@
 
 In this section, we highlight the papers, blogs, and open-source code from IBM's TSFM group.
 
+**HuggingFace Model releases**
+
+PatchTSMixer: https://huggingface.co/docs/transformers/main/en/model_doc/patchtsmixer
+
+PatchTST: https://huggingface.co/docs/transformers/main/en/model_doc/patchtst
+
+
 **Publications**
 
 4 KDD, 1 ICLR, 1 AAAI, 1 ICML, 2 preprints, Total citations: 500
@@ -44,7 +51,7 @@ The Return of the Fallen: Transformers for Forecasting (May 25, 2023) https://to
 
 TS Foundation Models - The Battle of Time-series Transformers (June 26, 2023) https://www.linkedin.com/pulse/ts-foundation-models-battle-time-series-vijay-ekambaram/
 
-**OpenSource Models**
+**Other OpenSource Models**
 
 https://timeseriesai.github.io/tsai/models.tst.html
 
