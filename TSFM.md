@@ -27,6 +27,8 @@ PatchTST: https://huggingface.co/docs/transformers/main/en/model_doc/patchtst
 
 * **ConCerNet:** Wang Zhang, Tsui-Wei Weng, Subhro Das, Alexandre Megretski, Luca Daniel, Lam M. Nguyen. "ConCerNet: A Contrastive Learning Based Framework for Automated Conservation Law Discovery and Trustworthy Dynamical System Prediction", The 40th International Conference on Machine Learning (ICML 2023)
 
+* **TTMs:** Vijay Ekambaram, Arindam Jati, Nam H. Nguyen, Pankaj Dayama, Chandra Reddy, Wesley M. Gifford, Jayant Kalagnanam, "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series", https://arxiv.org/abs/2401.03955.
+
 **Workshops/Invited Talks/Tutorials:**
 
 * Lam M. Nguyen, Trang H. Tran, Wang Zhang, Subhro Das, Tsui-Wei Weng. "When Machine Learning meets Dynamical Systems: Theory and Applications", Workshop at The 37th Conference on Artificial Intelligence (AAAI 2023)
